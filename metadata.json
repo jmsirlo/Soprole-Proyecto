@@ -1,0 +1,6 @@
+{
+  "name": "Descarga Camiones",
+  "description": "Control de inventario, vencimientos y vida útil para descarga de camiones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
